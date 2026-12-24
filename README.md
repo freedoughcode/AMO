@@ -14,6 +14,15 @@ Responsieve statische website voor het amateurorkest A.M.O.
 
 Open `index.html` in een browser. Er zijn geen dependencies of build-stappen.
 
+## Controles
+
+```bash
+python3 scripts/validate_site.py
+node --check assets/script.js
+```
+
+De GitHub Actions-workflow voert deze controles uit bij pushes en pull requests.
+
 ## Nog aan te vullen
 
 - Contactgegevens en bestuursnamen
