@@ -7,7 +7,7 @@ Responsieve statische website voor het amateurorkest A.M.O.
 - Over A.M.O.: doel en activiteiten van de vereniging
 - Concertkalender: publicatie van concertdata
 - Contactgegevens: gegevens van het bestuur en de vereniging
-- Ledeninloggen: front-end prototype van de ledeninlog
+- Leden-login: front-end prototype van de leden-login
 - Publicatiegegevens ANBI: doel, activiteiten en registratiegegevens
 
 ## Lokaal bekijken
