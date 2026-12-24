@@ -80,6 +80,24 @@ a:hover {
   padding-block: 1.25rem;
 }
 
+.header-inner-logo {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+}
+
+.header-inner-logo .site-nav {
+  justify-self: center;
+}
+
+.header-logo {
+  width: 104px;
+  height: 104px;
+  border: 3px solid var(--gold);
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
 .brand {
   display: inline-flex;
   flex-direction: column;
@@ -533,6 +551,23 @@ h3 {
     width: 100%;
   }
 
+  .header-inner-logo {
+    grid-template-columns: 1fr auto;
+  }
+
+  .header-inner-logo .site-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: stretch;
+  }
+
+  .header-logo {
+    grid-column: 2;
+    grid-row: 1;
+    width: 88px;
+    height: 88px;
+  }
+
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -571,6 +606,11 @@ h3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     width: 100%;
     gap: 0.25rem;
+  }
+
+  .header-logo {
+    width: 80px;
+    height: 80px;
   }
 
   .card-grid {
