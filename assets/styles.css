@@ -409,6 +409,16 @@ h3 {
   color: var(--ink-soft);
 }
 
+.orchestra-embed {
+  display: block;
+  width: 100%;
+  height: 650px;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: #fff;
+  pointer-events: none;
+}
+
 .notice {
   padding: 1rem 1.25rem;
   border-left: 4px solid var(--gold);
@@ -624,6 +634,10 @@ h3 {
 
   .footer-grid {
     flex-direction: column;
+  }
+
+  .orchestra-embed {
+    height: 480px;
   }
 
   .login-card,

@@ -5,6 +5,7 @@ Responsieve statische website voor het amateurorkest A.M.O.
 ## Onderdelen
 
 - Over A.M.O.: doel en activiteiten van de vereniging
+- Orkest: dirigent en orkest opstelling
 - Concert-agenda: publicatie van concertdata
 - Media: links naar foto’s en video’s van concerten
 - Contactgegevens: gegevens van het bestuur en de vereniging
@@ -26,6 +27,7 @@ De GitHub Actions-workflow voert deze controles uit bij pushes en pull requests.
 
 ## Nog aan te vullen
 
+- Biografie en foto van Vincent Robert
 - Contactgegevens en bestuursnamen
 - Concertdata, programma’s en locaties
 - Officiële ANBI-registratiegegevens
