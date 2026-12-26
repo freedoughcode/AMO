@@ -182,7 +182,8 @@ a:hover {
 
 h1,
 h2,
-h3 {
+h3,
+h4 {
   font-family: var(--font-display);
   line-height: 1.15;
 }
@@ -200,6 +201,11 @@ h2 {
 h3 {
   margin: 0 0 0.75rem;
   font-size: 1.35rem;
+}
+
+h4 {
+  margin: 1rem 0 0.75rem;
+  font-size: 1.1rem;
 }
 
 .hero h1 em {
