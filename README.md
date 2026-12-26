@@ -27,7 +27,7 @@ De GitHub Actions-workflow voert deze controles uit bij pushes en pull requests.
 
 ## Nog aan te vullen
 
-- Biografie en foto van Vincent Robert
+- Foto van Vincent Robert
 - Contactgegevens en bestuursnamen
 - Concertdata, programma’s en locaties
 - Officiële ANBI-registratiegegevens
